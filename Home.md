@@ -1153,6 +1153,5 @@ sqlmap -u "https://target.com/page?id=1" --technique=E
 
 **The best operation is one that never appears in the forensic record. Failing that, ensure the record tells a different story.**
 
-*This document contains sensitive operational security information - handle with extreme care.*
-```
+
 
